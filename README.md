@@ -71,4 +71,4 @@ Ridge Regression provided the best generalization by balancing bias and variance
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/House-Price-Prediction-Using-Ridge-Lasso.git
+   git clone https://github.com/Manthan0207/House-Price-Prediction-Using-Ridge-Lasso.git
